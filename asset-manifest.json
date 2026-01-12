@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.4038b6f6.css",
+    "main.js": "/static/js/main.2651c016.js",
+    "static/media/3d_mascot_character_representing_instant_payment_technology_with_glowing_elements_64s9j8.jpg": "/static/media/3d_mascot_character_representing_instant_payment_technology_with_glowing_elements_64s9j8.6338665c9fe6710dd2d6.jpg",
+    "static/media/automated_scheduled_payment_system_with_calendar_interface_and_timing_controls_y5apcr.jpg": "/static/media/automated_scheduled_payment_system_with_calendar_interface_and_timing_controls_y5apcr.9ba61ebb3cf603c54e4e.jpg",
+    "static/media/business_corporate_payment_solution_with_enterprise_dashboard_and_analytics_lwbsi1.jpg": "/static/media/business_corporate_payment_solution_with_enterprise_dashboard_and_analytics_lwbsi1.6cd3918cddde7e88b783.jpg",
+    "static/media/international_travel_connectivity_service_with_globe_hologram_and_roaming_features_s94ru8.jpg": "/static/media/international_travel_connectivity_service_with_globe_hologram_and_roaming_features_s94ru8.3d79771a3344e124f16b.jpg",
+    "static/media/modern_payment_technology_featuring_holographic_interface_with_purple_and_pink_themes_slavg2.jpg": "/static/media/modern_payment_technology_featuring_holographic_interface_with_purple_and_pink_themes_slavg2.b564ec80589af3b59686.jpg",
+    "static/media/loyalty_rewards_program_with_purple_themed_coins_and_benefits_visualization_v18i4h.jpg": "/static/media/loyalty_rewards_program_with_purple_themed_coins_and_benefits_visualization_v18i4h.4fcebf40f4831fc28aaf.jpg",
+    "static/media/family_mobile_plan_management_dashboard_showing_multiple_connected_accounts_9jc0cu.jpg": "/static/media/family_mobile_plan_management_dashboard_showing_multiple_connected_accounts_9jc0cu.2ffc78ea5f759a74d1d9.jpg",
+    "static/media/instant_mobile_recharge_service_with_holographic_interface_and_speed_indicators_xbjv1p.jpg": "/static/media/instant_mobile_recharge_service_with_holographic_interface_and_speed_indicators_xbjv1p.6b58ff2505cc51dd1c4b.jpg",
+    "index.html": "/index.html",
+    "main.4038b6f6.css.map": "/static/css/main.4038b6f6.css.map",
+    "main.2651c016.js.map": "/static/js/main.2651c016.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4038b6f6.css",
+    "static/js/main.2651c016.js"
+  ]
+}
